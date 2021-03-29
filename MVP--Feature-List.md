@@ -30,7 +30,8 @@ This site will be a clone of the site Flickr where the photos will focus on city
        other users. For a registered user they can create, edit, or delete a comment. The comment will 
        include the user's name, their icon, and their message. 
      * Also before the comments there will be a list of tags associated with the images.
-     
+     (Likes/Followers/Following are bonus features)
+
 ## 4. User Profile Page
      * A user can click on their profile icon and will be directed to their profile page that will 
        contains their username, name, email address, list of photos, albums, liked photos, and other 
