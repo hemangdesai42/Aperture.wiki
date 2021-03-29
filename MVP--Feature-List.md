@@ -40,7 +40,7 @@ This site will be a clone of the site SoundCloud where the genre focus will be m
      * A right sidebar will also be present that contains users that the user follows and a blurb showing 
        number of followers, following, and uploaded tracks.
 
-## 5. Playlist Page
+## 5. Playlist Page Bonus
      * If a user clicks on a playlist they will be directed to a page with the persisting navbar, the 
        image of the playlist and the creator's username
      * Below will be a list of all the tracks in the playlist with the title, artist, and number of likes 
