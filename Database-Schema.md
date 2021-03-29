@@ -14,13 +14,13 @@
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
 | photo           | varchar       | not null      |
-| album           | varchar       |      |
-| userId          | string        | not null, foreign key >- User.id |
+| albumId           | varchar       |      |
+| userId          | string        | not null|
 | likes           | integer       |       |
 | created_date    | date          | not null      |
          
         * userId references Users table
-
+        * albumId references Albums table
 # Albums
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
