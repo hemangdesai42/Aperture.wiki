@@ -18,16 +18,16 @@ This site will be a clone of the site Flickr where the photos will focus on city
        left side with a search bar and profile icon button on the right.
      * On the homepage there will be a grid layout of images that can be hovered over to reveal 
        information such as artist name, and can be clicked on to be directed to that photo page.
-     * On the right side there will be a sidebar where popular photos in the first section, like photos 
-       in the second section, and followed artists below.
+     * On the right side there will be a sidebar with user photos in the first 
+ section and user albums in the second section.
 
 ## 3. Photo Page
      * When a user clicks on an image they are directed to the individual image page that contains the 
        persisting navbar, followed by the image in the center.
      * Below the image will have the author's name, a follow button if not following and if following 
        the button is not longer there it displays following.
-     * Below the information will have the like button as well as number of likes, and comments by 
-       other users. For a registered user they can create, edit, or delete a comment. The comment will 
+     * Below the information will have the like button as well as number of 
+       likes, and comments by other users. For a registered user they can create, edit, or delete a comment. The comment will 
        include the user's name, their icon, and their message. 
      * Also before the comments there will be a list of tags associated with the images.
      (Likes/Followers/Following are bonus features)
