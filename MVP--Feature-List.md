@@ -26,7 +26,7 @@ This site will be a clone of the site SoundCloud where the genre focus will be m
 ## 3. SongPage
      * If a user clicks on a song and navigates to its page they will be presented with the navbar that 
        is present throughout the site, a section where the songs information is displayed as well as a 
-       media player 
+       media player and a like button
      * Below the media player will be songs uploaded by the user who uploaded the song of the song page 
        with a right sidebar that displays other users to follow
      * Below this before the media player will be comments and a place where the user can create, edit, 
