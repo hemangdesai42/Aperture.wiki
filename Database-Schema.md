@@ -16,7 +16,7 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 | id              | integer       | not null, primary key       |
 | photo           | image(url)       | not null      |
 | albumId         | integer       |      |
-| userId          | string        | not null|
+| userId          | integer        | not null|
 | created_date    | date          | not null      |
       
         * userId references Users table
