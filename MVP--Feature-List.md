@@ -32,7 +32,7 @@ This site will be a clone of the site SoundCloud where the genre focus will be m
      * At the very bottom will be a media player where a user can rewind, play, pause, shuffle, and 
        repeat songs, as well as see a like button and a progress bar for the song playing.
 
-##4. User Profile Page
+## 4. User Profile Page
      * If a user clicks on their profile icon they will be directed to their profile page where their 
        profile image, username, name, and location will be displayed. 
      * Below that will be a navbar with all, liked tracks, albums, playlists
@@ -40,7 +40,7 @@ This site will be a clone of the site SoundCloud where the genre focus will be m
      * A right sidebar will also be present that contains users that the user follows and a blurb showing 
        number of followers, following, and uploaded tracks.
 
-## 3. Playlist Page
+## 5. Playlist Page
      * If a user clicks on a playlist they will be directed to a page with the persisting navbar, the 
        image of the playlist and the creator's username
      * Below will be a list of all the tracks in the playlist with the title, artist, and number of likes 
