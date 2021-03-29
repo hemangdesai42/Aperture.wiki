@@ -2,33 +2,58 @@
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| firstName       | varchar       | not null, unique      |
-| lastName        | varchar       | not null, unique       |
-| username        | email         | not null, unique      |
-| password        | varchar       | not null       |
-| email           | email         | not null, unique      |
-| playlist        | data          |   |
-| uploaded_song   | varchar       |      |
+| name            | varchar       | not null, unique            |
+| username        | email         | not null, unique            |
+| password        | varchar       | not null                    | 
+| email           | email         | not null, unique            |
+| followers       | integer       | not null,                   |
+| following       | integer       | not null,                   |
 
-# Songs
+# Photos
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| title           | varchar       | not null      |
+| photo           | varchar       | not null      |
 | album           | varchar       |      |
-| release_date    | date          | not null      |
-| userId        | string        | not null, foreign key >- User.id |
-| like            | boolean       |       |
+| userId          | string        | not null, foreign key >- User.id |
+| likes           | integer       |       |
+| created_date    | date          | not null      |
          
-            * userId references User table
+        * userId references Users table
+
+# Albums
+| __Column Name__ | __Data Type__ | __Details__ |
+|-----------------|---------------|-------------|
+| id              | integer       | not null, primary key       |
+| name            | varchar       | not null       |
+| photoId         | integer       | not null, Foreign Key      |
+| userId          | integer       | not null, Foreign Key      |
+| created_date    | date          | not null      |
+| likes           | integer       |          |
+
+        * userId references Users table
+        * photoId references Photos Table
 
 # Comments
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| userId          | int       | not null       |
-| songId          | int        | not null      |
+| comment         | string        | not null      |
+| userId          | integer           | not null       |
+| photoId         | integer           | not null      |
 
-        * userId references User table
-        * songId references Songs table
+        * userId references Users table
+        * photoId references Photos table
+
+# Tags
+| __Column Name__ | __Data Type__ | __Details__ |
+|-----------------|---------------|-------------|
+| id              | integer       | not null, primary key       |
+| userId          | integer       | not null       |
+| photoId         | integer       | not null, Foreign Key      |
+| tags            | varchar       |              |
+
+        * userId references Users table
+        * photoId references Photos table
+
        
