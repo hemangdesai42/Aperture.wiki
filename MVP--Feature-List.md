@@ -29,8 +29,11 @@ This site will be a clone of the site SoundCloud where the genre focus will be m
        media player 
      * Below the media player will be songs uploaded by the user who uploaded the song of the song page 
        with a right sidebar that displays other users to follow
+     * Below this before the media player will be comments and a place where the user can create, edit, 
+       and delete their own comments.
      * At the very bottom will be a media player where a user can rewind, play, pause, shuffle, and 
        repeat songs, as well as see a like button and a progress bar for the song playing.
+     
 
 ## 4. User Profile Page
      * If a user clicks on their profile icon they will be directed to their profile page where their 
