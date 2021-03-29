@@ -13,11 +13,12 @@
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| photo           | varchar       | not null      |
-| albumId           | varchar       |      |
+| photo           | image       | not null      |
+| albumId         | integer       |      |
 | userId          | string        | not null|
 | likes           | integer       |       |
 | created_date    | date          | not null      |
+| tagsId          | varchar        |     |
          
         * userId references Users table
         * albumId references Albums table
