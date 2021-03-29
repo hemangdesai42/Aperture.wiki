@@ -4,17 +4,17 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| name            | varchar       | not null, unique            |
-| username        | varchar         | not null, unique            |
-| password        | varchar       | not null                    | 
-| email           | email         | not null, unique            |
+| name            | string       | not null, unique            |
+| username        | string         | not null, unique            |
+| password        | string.binary       | not null                    | 
+| email           | string         | not null, unique            |
 | bio             | text         |            |
 
 # Photos
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| photo           | image(url)       | not null      |
+| photo           | string(url)       | not null      |
 | albumId         | integer       |      |
 | userId          | integer        | not null|
 | created_date    | date          | not null      |
@@ -26,10 +26,10 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| name            | varchar       | not null       |
+| name            | string       | not null       |
 | userId          | integer       | not null, Foreign Key      |
-| created_date    | date          | not null      |
-| description             | text         | not null,            |
+| description     | text         | not null,            |
+| createdAt       | date          | not null      |
 
         * userId references Users table
 
@@ -37,7 +37,7 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 | __Column Name__ | __Data Type__ | __Details__ |
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
-| comment         | text        | not null      |
+| userComment     | text        | not null      |
 | userId          | integer           | not null       |
 | photoId         | integer           | not null      |
 
@@ -49,7 +49,7 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
 | photoId         | integer       | not null, Foreign Key      |
-| TagName         | varchar       | not null    |
+| tagName         | string       | not null    |
 
         * photoId references Photos table
 
