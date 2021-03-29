@@ -5,7 +5,8 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
 | name            | varchar       | not null, unique            |
-| username        | email         | not null, unique            |
+| bio             | text         | not null,            |
+| username        | varchar         | not null, unique            |
 | password        | varchar       | not null                    | 
 | email           | email         | not null, unique            |
 
