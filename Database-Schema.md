@@ -5,10 +5,10 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 |-----------------|---------------|-------------|
 | id              | integer       | not null, primary key       |
 | name            | varchar       | not null, unique            |
-| bio             | text         | not null,            |
 | username        | varchar         | not null, unique            |
 | password        | varchar       | not null                    | 
 | email           | email         | not null, unique            |
+| bio             | text         |            |
 
 # Photos
 | __Column Name__ | __Data Type__ | __Details__ |
@@ -29,6 +29,7 @@ https://dbdiagram.io/d/60621a2aecb54e10c33dd035
 | name            | varchar       | not null       |
 | userId          | integer       | not null, Foreign Key      |
 | created_date    | date          | not null      |
+| description             | text         | not null,            |
 
         * userId references Users table
 
