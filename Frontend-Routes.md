@@ -53,6 +53,8 @@ This page is where the specific photos are displayed which will include a persis
 
 
      * GET        /photos/:id
+     * POST       /photos/:id
+     * DELETE     /photos/:id
      * POST       /photos/:id/comments
      * PUT/PATCH  /photos/:id/comments/:id
      * DELETE     /photos/:id/comments/:id
